@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدليل الشامل للمدارس العليا بالمغرب - GHtawjih</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #1a1c23;
+            --card-bg: #2d313d;
+            --primary-blue: #2563eb;
+            --accent-green: #4ade80;
+            --text-white: #ffffff;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            margin: 0; padding: 0;
+            line-height: 1.6;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        .search-section {
+            display: flex;
+            justify-content: center;
+            margin-top: -30px;
+            padding: 0 20px;
+        }
+
+        .search-container {
+            background: var(--card-bg);
+            display: flex;
+            width: 100%;
+            max-width: 700px;
+            padding: 10px;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .search-container input {
+            flex: 1; background: transparent; border: none; color: white;
+            padding: 10px 20px; outline: none; font-family: 'Cairo';
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            padding: 60px 5%;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card-header {
+            background: linear-gradient(45deg, #4ade80, #22c55e);
+            padding: 20px;
+            color: #1a1c23;
+            text-align: center;
+        }
+
+        .card-body { padding: 20px; }
+
+        .info-group {
+            background: rgba(255,255,255,0.03);
+            margin-bottom: 10px;
+            padding: 12px;
+            border-radius: 12px;
+            border-right: 4px solid var(--primary-blue);
+        }
+
+        .info-group b { color: var(--accent-green); display: block; margin-bottom: 5px; font-size: 0.9rem; }
+        .info-group span { font-size: 0.85rem; color: #ddd; }
+
+        .btn-link {
+            display: block;
+            text-align: center;
+            background: var(--primary-blue);
+            color: white;
+            padding: 12px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>GHtawjih: البوابة الشاملة للتوجيه 🎓</h1>
+        <p>معلومات دقيقة عن 20 مدرسة عليا (عمومي وخصوصي)</p>
+    </header>
+
+    <div class="search-section">
+        <div class="search-container">
+            <input type="text" id="searchInput" onkeyup="search()" placeholder="ابحث عن تخصص، مدينة، أو مدرسة...">
+        </div>
+    </div>
+
+    <div class="container" id="list">
+
+        <div class="card school">
+            <div class="card-header"><h3>UM6P - جامعة محمد السادس</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن متواجدة:</b><span>بن جرير، الرباط، العيون، الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات المتاحة:</b><span>هندسة (معلوميات، صناعية، كيميائية)، طب، تمريض، علوم سياسية، تدبير</span></div>
+                <div class="info-group"><b>📅 تاريخ التسجيل:</b><span>يبدأ من مارس ويستمر حتى سبتمبر (حسب المسلك)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (إجازة) / 5 سنوات (مهندس) / 6 سنوات (طب)</span></div>
+                <div class="info-group"><b>💰 المنح:</b><span>متوفرة بقوة (منح استحقاق ومنح اجتماعية تغطي الدراسة والسكن)</span></div>
+                <div class="info-group"><b>📈 عتبة القبول:</b><span>انتقاء أولي بناءً على النقط + مباراة كتابية + مقابلة شفوية</span></div>
+                <a href="https://www.um6p.ma" class="btn-link">رابط التسجيل الرسمي 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENCG - المدارس الوطنية للتجارة والتسيير</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن متواجدة:</b><span>سطات، كازا، طنجة، أغادير، فاس، مراكش، القنيطرة، وجدة، الجديدة...</span></div>
+                <div class="info-group"><b>🎓 التخصصات المتاحة:</b><span>التجارة الدولية، التسويق، التدبير المالي والمحاسباتي، الموارد البشرية</span></div>
+                <div class="info-group"><b>📅 تاريخ التسجيل:</b><span>من منتصف يونيو إلى منتصف يوليو</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>5 سنوات (دبلوم المدارس الوطنية للتجارة)</span></div>
+                <div class="info-group"><b>💰 المنح:</b><span>منحة التعليم العالي (المنحة الوطنية)</span></div>
+                <div class="info-group"><b>📈 عتبة القبول:</b><span>تتراوح عادة بين 15.00 و 16.50 (حسب المسلك والمدينة) + مباراة TAFEM</span></div>
+                <a href="https://www.encg.ma" class="btn-link">رابط التسجيل الرسمي 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENSA - المدارس الوطنية للعلوم التطبيقية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن متواجدة:</b><span>طنجة، تطوان، القنيطرة، فاس، مراكش، أغادير، وجدة، آسفي، الجديدة...</span></div>
+                <div class="info-group"><b>🎓 التخصصات المتاحة:</b><span>هندسة المعلوميات، الاتصالات، الميكانيك، الطاقة، الصناعية، المدنية</span></div>
+                <div class="info-group"><b>📅 تاريخ التسجيل:</b><span>من يونيو إلى يوليوز عبر منصة التوجيه</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>5 سنوات (سنتان تحضيريتان + 3 سنوات تخصص)</span></div>
+                <div class="info-group"><b>📈 عتبة القبول:</b><span>تتراوح بين 14.50 و 15.50 + مباراة مشتركة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل الرسمي 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>FMP - كليات الطب والصيدلة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن متواجدة:</b><span>الرباط، الدار البيضاء، مراكش، فاس، وجدة، طنجة، أغادير...</span></div>
+                <div class="info-group"><b>🎓 التخصصات المتاحة:</b><span>الطب العام، الصيدلة، طب الأسنان</span></div>
+                <div class="info-group"><b>📅 تاريخ التسجيل:</b><span>يونيو - يوليو</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>6 سنوات (للطب العام) / 6 سنوات (للصيدلة)</span></div>
+                <div class="info-group"><b>📈 عتبة القبول:</b><span>تحدد بعد الانتقاء (غالباً 15 فما فوق) + مباراة وطنية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل الرسمي 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>UIR - الجامعة الدولية للرباط</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن متواجدة:</b><span>الرباط (سلا الجديدة)</span></div>
+                <div class="info-group"><b>🎓 التخصصات المتاحة:</b><span>هندسة الطيران، الطاقة، طب الأسنان، الهندسة المعمارية، الحقوق، التدبير</span></div>
+                <div class="info-group"><b>💰 المنح:</b><span>منح دراسية تصل لـ 100% بناءً على الدخل والتميز</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>خصوصية بشراكة مع الدولة (شهادات معترف بها)</span></div>
+                <a href="https://www.uir.ac.ma" class="btn-link">رابط التسجيل الرسمي 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISPITS - معاهد المهن التمريضية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>أغلب مدن المغرب</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تعدد التخصصات، التخدير، القبالة، الترويض الطبي</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء (75% وطني + 25% جهوي) + مباراة كتابية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function search() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let cards = document.getElementsByClassName('school');
+            for (let i = 0; i < cards.length; i++) {
+                let text = cards[i].innerText.toLowerCase();
+                if (text.includes(input)) {
+                    cards[i].classList.remove('hidden');
+                } else {
+                    cards[i].classList.add('hidden');
+                }
+            }
+        }
+    </script>
+</body>
+</html><div class="card school">
+            <div class="card-header"><h3>ENSAM - المدارس الوطنية العليا للفنون والمهن</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مكناس، الدار البيضاء، الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة ميكانيكية، هندسة صناعية، طاقة، تكنولوجيا التصنيع، الذكاء الاصطناعي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليوز (عبر منصة tawjihi.ma)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>5 سنوات (سنتين تحضيريتين + 3 سنوات تخصص مهندس)</span></div>
+                <div class="info-group"><b>📈 العتبة:</b><span>تتراوح بين 15.00 و 16.00 حسب الشعبة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISIC - المعهد العالي للإعلام والاتصال</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الصحافة المكتوبة، السمعي البصري، التواصل المؤسساتي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (إجازة) / 5 سنوات (ماستر)</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء أولي (نقطة الباك) + مباراة كتابية + اختبار شفوي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>EHTP - المدرسة الحسنية للأشغال العمومية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الهندسة المدنية، الأرصاد الجوية، هندسة الإعلاميات، الهندسة الكهربائية</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليوز (بعد المباراة الوطنية المشتركة CNC)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (سلك المهندسين)</span></div>
+                <div class="info-group"><b>🏠 الإقامة:</b><span>تتوفر على داخلية (Internat) للطلبة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IAV - معهد الحسن الثاني للزراعة والبيطرة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الالتحاق بالرباط (السنة التحضيرية APESA)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الطب البيطري، الهندسة القروية، الطوبوغرافيا، الصناعات الغذائية</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو (عبر بوابة المعهد)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>6 سنوات للطب البيطري / 5 سنوات للهندسة</span></div>
+                <div class="info-group"><b>📈 العتبة:</b><span>انتقاء بناءً على معدل الباكالوريا (غالباً 16+)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>APESA - السنة التحضيرية للدراسات الزراعية العليا</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 الهدف:</b><span>توجيه الطلبة نحو IAV أو ENAM بعد سنة من الدراسة المكثفة</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء بناءً على المعدل الوطني للباكالوريا</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENAM - المدرسة الوطنية للفلاحة بمكناس</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مكناس</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تربية المواشي، وقاية النباتات، الاقتصاد القروي، البستنة</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>5 سنوات (سلك المهندس)</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>انتقاء + مباراة كتابية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISPITS - معاهد المهن التمريضية وتقنيات الصحة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط، كازا، فاس، مراكش، طنجة، أغادير، تطوان...</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التخدير والإنعاش، الأشعة، المختبر، القبالة، ترويض طبي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليوز - غشت</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (إجازة) / 5 سنوات (ماستر)</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>75% معدل الوطني + 25% جهوي + مباراة كتابية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INPT - المعهد الوطني للبريد والمواصلات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الأمن السيبراني، الحوسبة السحابية، الشبكات، الأنظمة المدمجة</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليوز (لأصحاب الأقسام التحضيرية أو DEUG)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (سلك المهندس)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENSET - المدرسة العليا لأساتذة التعليم التقني</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>المحمدية، الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الهندسة الكهربائية، الهندسة الميكانيكية، المعلوميات، الاقتصاد والتدبير</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليوز</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (إجازة مهنية) / 5 سنوات (مهندس)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>AIAC - أكاديمية محمد السادس الدولية للطيران المدني</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء (النواصر)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>مراقب جوي، مهندس إلكترونيك سلامة الطيران، مهندس صناعي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>انتقاء + مباراة كتابية + اختبار طبي ونفسي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENS - المدارس العليا للأساتذة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط، الدار البيضاء، فاس، مراكش، مكناس، تطوان</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الإجازة في التربية (التعليم الابتدائي والثانوي)</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليوز</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء + مباراة كتابية + مقابلة شفوية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>UM6SS - جامعة محمد السادس لعلوم الصحة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء (أنفا وسيدي معروف)، الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الطب، طب الأسنان، الصيدلة، القبالة، تقنيات الأشعة</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>خصوصية (مؤسسة ذات نفع عام)</span></div>
+                <div class="info-group"><b>💰 المنح:</b><span>تمنح للطلبة المتفوقين والمنحدرين من أسر معوزة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENA - المدرسة الوطنية للهندسة المعمارية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط، فاس، تطوان، مراكش، أغادير، وجدة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الهندسة المعمارية والتعمير</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليوز</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>6 سنوات (للحصول على دبلوم مهندس معماري)</span></div>
+                <div class="info-group"><b>📈 العتبة:</b><span>انتقاء (غالباً 16+) + مباراة كتابية + شفوي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISADAC - المعهد العالي للفن المسرحي والتنشيط الثقافي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التمثيل، السينوغرافيا، التنشيط الثقافي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليو</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>مباراة على عدة مراحل (أداء فني ومقابلة)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISMAGI - المعهد العالي للإدارة والمعلوماتية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الذكاء الاصطناعي، الأمن السيبراني، التدبير المالي</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>خصوصية معتمدة</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (إجازة) / 5 سنوات (ماستر)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INAS - المعهد الوطني للعمل الاجتماعي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>طنجة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الخدمة الاجتماعية، التنمية البشرية</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليو</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>4 سنوات</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>انتقاء + مباراة كتابية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INSAP - المعهد الوطني لعلوم الآثار والتراث</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الآثار، المتاحف، التراث الثقافي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليو</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء + مباراة كتابية + اختبار اللغة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISMT - المعهد العالي للمهن التمريضية (عسكري)</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط (المستشفى العسكري)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تمريض عسكري، تقنيات الصحة</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>عسكرية (تكوين ضباط صف)</span></div>
+                <div class="info-group"><b>💰 الامتيازات:</b><span>راتب شهري أثناء التكوين + توظيف مباشر</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISHR - المعهد العالي للسياحة والفندقة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>طنجة، مراكش، الرباط، أغادير</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تدبير الفنادق، فنون الطبخ، إدارة المنتجع السياحي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>انتقاء + مقابلة شفوية باللغة الأجنبية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISEM - المعهد العالي للدراسات البحرية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>ملاحة بحرية، ميكانيك بحري</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>انتقاء + مباراة + اختبار لياقة بدنية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div><div class="card school">
+            <div class="card-header"><h3>BTS - أقسام تحضير شهادة التقني العالي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>تتواجد في عدة ثانويات تقنية بمدن المملكة (الرباط، كازا، مراكش، طنجة...)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>المحاسبة، الأنظمة المعلوماتية، الميكانيك، الكهرباء، تسيير المقاولات</span></div>
+                <div class="info-group"><b>📅 تاريخ التسجيل:</b><span>يونيو - يوليو (عبر e-bts)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان (2) للحصول على دبلوم BTS</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء بناءً على نقطة الباكالوريا (75% وطني + 25% جهوي)</span></div>
+                <a href="https://e-bts.men.gov.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>EST - المدارس العليا للتكنولوجيا</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء، سلا، فاس، مكناس، أغادير، وجدة، آسفي، كلميم...</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الهندسة المدنية، الشبكات، التدبير، تقنيات التسويق، المعلوميات</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليو (عبر منصة tawjihi.ma)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان (DUT) مع إمكانية إكمال الإجازة والماستر</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ERA - المدرسة الملكية الجوية (عسكرية)</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكش</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>سلك المهندسين (طيار)، سلك الإجازة (مراقب جوي، تقني)</span></div>
+                <div class="info-group"><b>📅 تاريخ التسجيل:</b><span>مارس - أبريل</span></div>
+                <div class="info-group"><b>💰 الامتيازات:</b><span>مجانية التكوين، السكن، راتب شهري، وتوظيف مباشر كضابط</span></div>
+                <div class="info-group"><b>📈 الشروط:</b><span>العمر أقل من 20 سنة، طول القامة، وبنية جسدية سليمة</span></div>
+                <a href="https://recrutement.far.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ERN - المدرسة الملكية البحرية (عسكرية)</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>ضابط في البحرية الملكية (طاقة، عمليات، ملاحة)</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مارس - أبريل</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>4 إلى 5 سنوات</span></div>
+                <a href="https://recrutement.far.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISITT - المعهد العالي الدولي للسياحة بطنجة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>طنجة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تدبير المقاولات السياحية، تدبير الفنادق، فنون الطبخ</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء + مباراة كتابية + مقابلة شفوية بلغات أجنبية</span></div>
+                <a href="https://www.isitt.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ESBA - المدرسة العليا للفنون الجميلة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التصميم الجرافيكي، الفنون التشكيلية، التصميم الداخلي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو</span></div>
+                <div class="info-group"><b>📝 المباراة:</b><span>اختبار في الرسم، الثقافة العامة، ومقابلة شفوية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INPT - المعهد الوطني للبريد والمواصلات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الأمن الرقمي، تحليل البيانات، السحابيات (Cloud)، الشبكات</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>أصحاب الأقسام التحضيرية (CNC) أو المتفوقين في DEUG</span></div>
+                <a href="https://www.inpt.ac.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENSEM - المدرسة الوطنية العليا للكهرباء والميكانيك</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الهندسة الكهربائية، الميكانيكية، المعلوميات، الذكاء الاصطناعي</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (سلك المهندس)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISEM - المعهد العالي للدراسات البحرية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>ضابط مكلف بالنوبة (سطح)، مهندس ميكانيكي بحري</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-group"><b>📈 العتبة:</b><span>انتقاء (نقط عالية في الفيزياء والرياضيات) + مباراة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IMS - معهد المعادن بمراكش</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكش</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الجيولوجيا التطبيقية، الكهرو ميكانيك، المعادن والمركبات</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان (دبلوم تقني متخصص)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENCG UIASS - مدرسة التدبير بجامعة الشيخ زايد</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التدبير، المالية، التسويق الصحي</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>خصوصية تابعة لمؤسسة الشيخ زايد</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ESG - المدرسة العليا للتدبير</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التواصل، المالية، التجارة الدولية، المعلوميات</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>خصوصية معتمدة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IGA - معهد الحكامة والمعلوميات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء، الرباط، مراكش</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة النظم، الشبكات، المحاسبة والمالية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>HEM - معهد العالي للتدبير</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء، الرباط، مراكش، طنجة، فاس</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>إدارة الأعمال، المالية، التسويق</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>اختبارات كتابية ومقابلة (مستوى عالٍ في التواصل)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ESITH - المدرسة العليا لصناعة النسيج والألبسة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة النسيج، اللوجستيك، تسيير الانتاج</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء + مباراة كتابية + مقابلة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFFM - معهد تكوين الأطر في المجال المينائي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>اللوجستيك المينائي، صيانة معدات الموانئ</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFMIA - معاهد التكوين في مهن صناعة السيارات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>القنيطرة، طنجة، الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>صيانة السيارات، الأنظمة التلقائية، الكترونيك السيارات</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليو - أغسطس</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان (تقني متخصص)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IMA - معهد مهن الطيران</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>النواصر (الدار البيضاء)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تجميع الطائرات، صيانة المحركات، الأسلاك الكهربائية للطائرات</span></div>
+                <div class="info-group"><b>💰 الامتيازات:</b><span>تكوين مرتبط بالتشغيل المباشر في شركات الطيران</span></div>
+                <a href="#" class="btn-apply">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INAU - المعهد الوطني للتهيئة والتعمير</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التعمير، إعداد التراب الوطني، التنمية المستدامة</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليو</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء + مباراة كتابية + شفوي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>OFPPT - معاهد التكوين المهني</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>جميع مدن المغرب</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>أكثر من 200 تخصص (تقني، تقني متخصص)</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يبدأ عادة من مايو ويستمر حسب المقاعد</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>حسب الاستحقاق والشعبة المختارة</span></div>
+                <a href="https://www.ofppt.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div><div class="card school">
+            <div class="card-header"><h3>ISITT - المعهد العالي الدولي للسياحة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>طنجة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تدبير العمليات الفندقية، تدبير المقاولات السياحية، فنون الطبخ</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو - يونيو</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (إجازة) / 5 سنوات (ماستر)</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء + مباراة كتابية + مقابلة شفوية باللغة الفرنسية والإنجليزية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISTA - المعهد المتخصص للتكنولوجيا التطبيقية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>جميع أقاليم المغرب (أكثر من 300 مركز)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التطوير الرقمي، الشبكات، الكهرباء، ميكانيك السيارات، النجارة، المحاسبة</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يبدأ من أبريل (نظام الملفات)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان (2) للحصول على دبلوم تقني متخصص</span></div>
+                <a href="https://www.myway.ac.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ERSSM - المدرسة الملكية لمصالح الصحة العسكرية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الطب العسكري، طب الأسنان، الصيدلة (للضباط)</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مارس - أبريل</span></div>
+                <div class="info-group"><b>💰 الامتيازات:</b><span>راتب شهري، سكن جامعي عسكري، تغطية صحية، وتوظيف مباشر</span></div>
+                <div class="info-group"><b>⚠️ الشروط:</b><span>عمر بين 18 و22 سنة، طول لا يقل عن 1.65م للذكور و1.60م للإناث</span></div>
+                <a href="https://recrutement.far.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IGA - المعهد العالي للهندسة والمعلوميات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء، الرباط، مراكش</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة البرمجيات، النظم المدمجة، المالية والمحاسبة</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>خصوصي معترف به من الدولة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>SUP'H Droit - كلية الحقوق والعلوم السياسية (UIR)</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط (سلا)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>القانون العام، القانون الخاص، العلاقات الدولية</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>مقابلة شفوية واختبار لغات</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ESCA - مدرسة التدبير بالدار البيضاء</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>المالية الدولية، التسويق، التدبير اللوجيستي</span></div>
+                <div class="info-group"><b>🏆 الترتيب:</b><span>مصنفة كأفضل مدرسة أعمال في إفريقيا لعدة سنوات</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFA - معهد فنون الحلاقة والتجميل</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء، الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التصميم الفني، التجميل الطبي، الحلاقة العصرية</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنة إلى سنتين</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>BTS GESTION - تدبير المقاولات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكز BTS في المدن الكبرى</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تدبير المقاولات الصغرى والمتوسطة، المحاسبة</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليو</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IMS - معهد المعادن بتويسيت</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>وجدة (تويسيت)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الهندسة الطوبوغرافية، الهندسة الكهروميكانيكية</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء بناءً على نقطة الفيزياء والرياضيات في الباك</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFTS - معهد التكوين التقني في الأشغال العمومية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكش، وجدة، فاس، أكادير</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>رسم البناء، الهندسة المدنية، الطرق والقناطر</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENAM - المدرسة الوطنية للفلاحة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مكناس</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الاقتصاد القروي، الإنتاج النباتي، حماية النباتات</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>5 سنوات</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISADAC - معهد الفن المسرحي والتنشيط الثقافي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التمثيل، السينوغرافيا، التنشيط الثقافي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليو</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISTAHT - معاهد الفندقة والسياحة (OFPPT)</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكش، أغادير، ورزازات، طنجة، كازا</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>خدمة المطاعم، المخبزة، الإرشاد السياحي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ITARA - معهد تكوين تقنيي الطيران</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط (قاعدة القوات الملكية الجوية)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تقنيات صيانة الطائرات، الرادار</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>عسكرية (تكوين تقنيين)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INAS - المعهد الوطني للعمل الاجتماعي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>طنجة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>المساعدة الاجتماعية، التدبير الاجتماعي</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>4 سنوات</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFMIA - معاهد مهن صناعة السيارات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>طنجة (الملوسة)، القنيطرة، كازا</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تجميع السيارات، صيانة الروبوتات الصناعية</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يوليو</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IRTSEPS - المعهد الملكي لتكوين الأطر</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط (مولاي رشيد)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التدريب الرياضي، حماية الطفولة، التنشيط السوسيو-ثقافي</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>سبتمبر</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INSAP - معهد علوم الآثار والتراث</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الآثار ما قبل التاريخ، الآثار الإسلامية، الأنثروبولوجيا</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INBA - المعهد الوطني للفنون الجميلة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>تطوان</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الأشرطة المرسومة (BD)، التصميم، الصباغة</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>مباراة فنية (رسم) + ثقافة فنية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISPM - المعهد العالي للصيد البحري</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>أغادير</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الصيد البحري، ميكانيك السفن، معالجة منتجات الصيد</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div><div class="card school">
+            <div class="card-header"><h3>ISCAE - المعهد العالي للتجارة وإدارة المقاولات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط، الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التدبير، المحاسبة، المالية، التسويق</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>أبريل - مايو</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>3 سنوات (بعد باك+2)</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>انتقاء دقيق جداً + مباراة كتابية + شفوي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENSA Kenitra - المدرسة الوطنية للعلوم التطبيقية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>القنيطرة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة النظم المدمجة، الشبكات والاتصالات، الهندسة الصناعية</span></div>
+                <div class="info-group"><b>📈 العتبة:</b><span>حسب المباراة المشتركة (14.50+)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IAV Agadir - معهد الحسن الثاني للزراعة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>أكادير (مركب البستنة)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>البستنة، وقاية النباتات، هندسة المناظر الطبيعية</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>عبر APESA الرباط</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ESITH - مدرسة صناعة النسيج والألبسة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة اللوجستيك، تسيير سلسلة الإمداد، إدارة الجودة</span></div>
+                <div class="info-group"><b>📈 القبول:</b><span>مباراة كتابية + اختبار نفس تقني</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISEM - معهد الدراسات البحرية</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الملاحة البحرية، الميكانيك البحرية، الهندسة البحرية</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>مايو</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INAU - المعهد الوطني للتهيئة والتعمير</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التخطيط الحضري، سياسة المدينة، التنمية القروية</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>5 سنوات</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISADAC - معهد الفن المسرحي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>السينوغرافيا، الإخراج المسرحي، التمثيل</span></div>
+                <div class="info-group"><b>📝 المباراة:</b><span>اختبارات أداء فني أمام لجنة متخصصة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IRFC - معهد تكوين أطر الشبيبة والرياضة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط (مولاي رشيد)، سلا، الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التدريب الرياضي العالي، التنشيط السوسيو-ثقافي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>مركز التأهيل الفندقي بمراكش</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكش</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>فنون الطبخ العالمي، الحلويات، خدمة المطاعم</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INAS - المعهد الوطني للعمل الاجتماعي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>طنجة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>المساعدة الاجتماعية، الإرشاد الأسري</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>INSAP - معهد علوم الآثار والتراث</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>علم الآثار، صيانة التراث الثقافي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISPM - المعهد العالي للصيد البحري</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>أكادير</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تكنولوجيا الصيد، معالجة وتثمين منتجات الصيد</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ITPB - معهد التكوين في بناء الطرق</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكش، وجدة</span><div class="card school">
+            <div class="card-header"><h3>ISMAC - المعهد العالي لمهن السمعي البصري والسينما</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الإخراج، السيناريو، التصوير، الصوت، المونتاج، الإنتاج</span></div>
+                <div class="info-group"><b>📅 التسجيل:</b><span>يونيو - يوليو</span></div>
+                <div class="info-group"><b>📝 القبول:</b><span>انتقاء + مباراة كتابية + اختبار تطبيقي وشفوي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFRMEE - معاهد التكوين في مهن الطاقات المتجددة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>وجـدة، طنجة، ورزازات</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الطاقة الشمسية، الطاقة الريحية، الكفاءة الطاقية</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان (تقني متخصص)</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ISGI - المعهد المتخصص في التسيير والمعلوميات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء، الرباط، مراكش، فاس...</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تسيير المقاولات، المحاسبة، التجارة، الأنظمة الرقمية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ESMC - المدرسة العليا للمعلوميات والتجارة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الدار البيضاء</span></div>
+                <div class="info-group"><b>🏢 النوع:</b><span>خصوصية معتمدة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة البرمجيات، التسويق الرقمي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFTM - معهد التكوين السياحي</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>مراكش، أغادير</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>وكالات الأسفار، الإرشاد السياحي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFR - معهد التكوين السككي (ONCF)</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط (سلا)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>سياقة القطارات، صيانة المنشآت السككية</span></div>
+                <div class="info-group"><b>⚠️ ملاحظة:</b><span>يفتح غالباً لموظفي المكتب أو بمباريات خاصة جداً</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFMEREE - معهد مهن نجاعة الطاقة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>المضيق، وجدة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تركيب الألواح الشمسية، الصيانة الكهرو ميكانيكية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENS - سلك الإجازة في الرياضيات والفيزياء</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط، تطوان، فاس</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>الرياضيات الجامعية، الفيزياء والكيمياء</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>CPGE - الأقسام التحضيرية للمدارس العليا</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>أغلب المدن الكبرى بالمغرب</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>MPSI, PCSI, ECT, ECS</span></div>
+                <div class="info-group"><b>📈 العتبة:</b><span>انتقاء دقيق جداً بناءً على معدل الرياضيات والفيزياء (16.50+)</span></div>
+                <div class="info-item"><b>⏳ مدة الدراسة:</b><span>سنتان للتحضير للمباراة الوطنية CNC</span></div>
+                <a href="https://www.cpge.ac.ma" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>Sup'Management - المدرسة العليا للتدبير</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>فاس، الدار البيضاء</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>إدارة الأعمال، هندسة النظم، السياحة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IRFC - معهد تكوين أطر الشبيبة والرياضة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط (مركز يعقوب المنصور)</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تنشيط الطفولة، التدبير الرياضي</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>IFRIS - معهد علوم التمريض</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرباط</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التمريض المتعدد الاختصاصات، تقني الأشعة</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>ENCG Dakhla - مدرسة التجارة بالداخلة</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الداخلة</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>التجارة والتسيير، السياحة الصحراوية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>EST Laayoune - المدرسة العليا للتكنولوجيا</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>العيون</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>تقنيات التدبير، الهندسة المدنية</span></div>
+                <a href="#" class="btn-link">رابط التسجيل 🔗</a>
+            </div>
+        </div>
+
+        <div class="card school">
+            <div class="card-header"><h3>FST Errachidia - كلية العلوم والتقنيات</h3></div>
+            <div class="card-body">
+                <div class="info-group"><b>📍 المدن:</b><span>الرشيدية</span></div>
+                <div class="info-group"><b>🎓 التخصصات:</b><span>هندسة المياه، البيئة، الإعلاميات</span></div>
